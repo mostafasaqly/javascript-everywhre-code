@@ -1,0 +1,15 @@
+Install : https://www.postgresql.org/download/      => Remember Password
+
+createdb -h localhost -p 5433 -U postgres taskflow
+
+PowerShell => VS Code
+$env:PGHOST = "localhost"
+$env:PGPORT = "5433"
+$env:PGUSER = "postgres"
+
+ 
+%APPDATA%\postgresql\pgpass.conf
+localhost:5433:*:postgres:YOUR_PASSWORD
+ 
+Extensions : @id:ms-ossdata.vscode-pgsql
+Material Icons Theme
